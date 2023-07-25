@@ -1,4 +1,4 @@
-# Installing spikeinterface with klustkwik
+# Installing spikeinterface with klustakwik
 I’m not sure if the order of installation for step 1-3 matters, but after a long struggle this is what works and I’m superstitious in that klustakwik should precede spikeinterface. 
 
 ## 1. Create a conda environment with Python 3.7
